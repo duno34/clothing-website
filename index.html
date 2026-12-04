@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StyleHub - Clothing Store</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2 class="logo">StyleHub</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="#products">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to StyleHub</h1>
+            <p>Discover Your Perfect Style</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+
+        <h2>Our Latest Collection</h2>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="T-Shirt">
+                <h3>Classic T-Shirt</h3>
+                <p>Price: ₹499</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600" alt="Jeans">
+                <h3>Denim Jeans</h3>
+                <p>Price: ₹999</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600" alt="Jacket">
+                <h3>Stylish Jacket</h3>
+                <p>Price: ₹1499</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600" alt="Top">
+                <h3>Women's Top</h3>
+                <p>Price: ₹699</p>
+                <button onclick="addToCart()">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            Welcome to StyleHub! We provide fashionable,
+            comfortable and affordable clothes for everyone.
+            Our goal is to make you look stylish every day.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: stylehub@example.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Location: India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 StyleHub. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
